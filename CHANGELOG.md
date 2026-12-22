@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.3](https://github.com/compliance-framework/plugin-aws-vpc-subnet-policies/compare/v0.1.2...v0.1.3) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** bump opa to v1.23.0 ([#14](https://github.com/compliance-framework/plugin-aws-vpc-subnet-policies/issues/14)) ([7faabd6](https://github.com/compliance-framework/plugin-aws-vpc-subnet-policies/commit/7faabd6f4fc72a6a94b6260c634b1d9c533305f7))
+
 ## [0.1.2](https://github.com/compliance-framework/plugin-aws-vpc-subnet-policies/compare/v0.1.1...v0.1.2) (2026-12-02)
 
 
